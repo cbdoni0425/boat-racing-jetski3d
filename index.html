@@ -250,4 +250,9 @@ OB.forEach(o=>{mm.fillStyle='#f90';mm.fillRect(X(o.x)-1,Z(o.z)-1,3,3)});skis.for
 for(let i=0;i<NP;i++)if(pl[i]>0){pp[i*3]+=pv[i*3]*dt;pp[i*3+1]+=pv[i*3+1]*dt;pp[i*3+2]+=pv[i*3+2]*dt;pv[i*3+1]-=9*dt;pl[i]-=dt*1.3;if(pl[i]<=0)pp[i*3+1]=-999}
 pg.attributes.position.needsUpdate=true;renderer.render(scene,cam)}
 build(0);skis=[P1];menu();requestAnimationFrame(loop);
-</script></body></html>
+</script><script>
+if ("serviceWorker" in navigator) {
+  navigator.serviceWorker.register("./sw.js");
+}
+</script>
+</body></html>
